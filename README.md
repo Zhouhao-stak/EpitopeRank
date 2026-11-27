@@ -7,6 +7,8 @@
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/downloads/)
 [![License: AGPL-3.0](https://img.shields.io/badge/License-AGPL--3.0-blue.svg)](LICENSE)
 
+> **ESM-2 大模型双引擎升级版已发布**：[**Zhouhao-stak/EpitopeRank-ESM2**](https://github.com/Zhouhao-stak/EpitopeRank-ESM2)（集成 ESM-2-650M LoRA 5 折 + BigMHC-IM 双引擎合作打分、TESLA 多组学临床融合与 10 篇/20 篇真实顶刊零泄露基准数据）。
+
 丢进一批 rMATS 结果，出来一份能读懂、能复现、能直接写进论文的剪接分析报告；
 需要往下游走一步时，再把它变成 HLA 呈递的候选新抗原肽。
 
